@@ -92,11 +92,49 @@ A Python-based data analysis and machine learning project using the **UCI Studen
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=salilaryan12&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=salilaryan12&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salilaryan12&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=salilaryan12&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=salilaryan12&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=salilaryan12&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+[![GitHub Trophies](https://gitshine.com/trophy?username=salilaryan12&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8)](https://github.com/salilaryan12)
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=salilaryan12&theme=tokyo-night&hide_border=true)](https://github.com/salilaryan12)
+
+</div>
+
+---
+
+## 📅 Contribution Calendar
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/409ba5/salilaryan12" alt="GitHub Contribution Calendar" width="100%" />
 
 </div>
 
@@ -109,26 +147,6 @@ A Python-based data analysis and machine learning project using the **UCI Studen
 - Learning better software engineering practices
 - Exploring real-world datasets
 - Strengthening my problem-solving and programming skills
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=salilaryan12&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Trophies" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=salilaryan12&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-
-</div>
 
 ---
 
