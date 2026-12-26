@@ -120,16 +120,6 @@ A Python-based data analysis and machine learning project using the **UCI Studen
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=salilaryan12&theme=tokyo-night&hide_border=true)](https://github.com/salilaryan12)
-
-</div>
-
----
-
 ## 📅 Contribution Calendar
 
 <div align="center">
