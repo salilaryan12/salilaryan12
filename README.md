@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+ <div align="center">
 
 # Hi, I'm Salil Aryan 👋
 
@@ -6,11 +6,11 @@
 
 *Turning raw data into meaningful insights and building practical applications.*
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Developer;Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Always+Learning+and+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Python+Developer;Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Always+Learning+and+Building)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Developer;Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Always+Learning+and+Building" alt="Typing SVG" />
 
+![Profile Views](https://komarev.com/ghpvc/?username=salilaryan12&style=for-the-badge&color=blue)
 
-
-\</div>
+</div>
 
 ---
 
@@ -32,32 +32,37 @@ I enjoy turning raw data into meaningful insights and building practical applica
 
 ### 💻 Programming Languages
 
-\<p>
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-\</p>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
 ### 📊 Data Analysis & Visualization
 
-\<p> \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)" /> \</p>
+<p>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
+</p>
 
 ### 🤖 Machine Learning
 
-\<p>
-\<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
-\</p>
+<p>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
 
 ### ⚙️ Tools & Platforms
 
-\<p>
-\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-\</p>
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
 ---
 
@@ -85,53 +90,53 @@ A Python-based data analysis and machine learning project using the **UCI Studen
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-stats-extended.vercel.app/api?username=salilaryan12&show_icons=true&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api?username=salilaryan12\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=salilaryan12&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
-\<img height="165" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=salilaryan12&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=salilaryan12\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=salilaryan12&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-\</div>
+</div>
 
 ---
 
 ## 🔥 GitHub Streak
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://streak-stats.demolab.com?user=salilaryan12&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=salilaryan12\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=salilaryan12&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-\</div>
+</div>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-\<div align="center">
+<div align="center">
 
+[![GitHub Trophies](https://gitshine.com/trophy?username=salilaryan12&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8)](https://github.com/salilaryan12)
 
-
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=salilaryan12&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=salilaryan12\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub Contribution Activity Graph" width="100%" />
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=salilaryan12&theme=tokyo-night&hide_border=true)](https://github.com/salilaryan12)
 
-\</div>
+</div>
 
 ---
 
 ## 📅 Contribution Calendar
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://ghchart.rshah.org/409ba5/salilaryan12](https://ghchart.rshah.org/409ba5/salilaryan12)" alt="GitHub Contribution Calendar" width="100%" />
+<img src="https://ghchart.rshah.org/409ba5/salilaryan12" alt="GitHub Contribution Calendar" width="100%" />
 
-\</div>
+</div>
 
 ---
 
@@ -147,24 +152,24 @@ A Python-based data analysis and machine learning project using the **UCI Studen
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/salilaryan12](https://github.com/salilaryan12)">
-\<img src="[https://img.shields.io/badge/GitHub-salilaryan12-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-salilaryan12-181717?style=for-the-badge\&logo=github)" />
-\</a>
+<a href="https://github.com/salilaryan12">
+<img src="https://img.shields.io/badge/GitHub-salilaryan12-181717?style=for-the-badge&logo=github" />
+</a>
 
-\<a href="mailto\:salilaryan7084\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
+<a href="mailto:salilaryan7084@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💡 Always Learning. Always Building.
 
 *Thanks for visiting my profile!*
 
-\</div>
+</div>
